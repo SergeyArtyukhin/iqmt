@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DFT and Models 2021 — Psi-k School</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="DFT and Models 2021: Psi-k School &quot;Bridging first-principles calculations and effective Hamiltonians&quot;, June 7-16, 2021, hosted online by IIT Genova. Programme and talk recordings." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" /></noscript>
+    <link rel="canonical" href="https://iqmt.eu/dft2models/" />
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .page-section { padding: 2rem 0 0; }
+      .back-link { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; text-decoration: none; }
+      .back-link:hover { color: var(--accent); }
+      .event-hero { padding: 2rem; }
+      .event-hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 0.3rem; }
+      .event-sub { font-size: 1.15rem; font-weight: 600; margin: 0.2rem 0 0.6rem; }
+      .event-meta { color: var(--muted); }
+      .organizers { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin-top: 1rem; }
+      .schedule-card h3 { margin: 1.4rem 0 0.4rem; font-size: 1.05rem; }
+      .schedule-card h3:first-child { margin-top: 0; }
+      ul.schedule { list-style: none; padding: 0; margin: 0; }
+      ul.schedule li { display: flex; gap: 1rem; padding: 0.35rem 0; border-top: 1px solid var(--border); }
+      ul.schedule .time { flex: 0 0 3.2rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+      ul.schedule .time:only-child, ul.schedule li .time[data-wide] { flex-basis: 6rem; }
+      .rec { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
+      .section-card + .section-card { margin-top: 1.25rem; }
+      .section-card p { line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/" aria-label="QMT home">
+          <span class="brand-mark">QMT</span>
+          <span>Quantum Materials Theory Group</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="/#people">Team</a>
+          <a href="/#publications">Publications</a>
+          <a href="/#conferences">Talks</a>
+          <a href="/#codes">Codes</a>
+          <a href="/#alumni">Alumni</a>
+          <a href="/#theses">Theses</a>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-section">
+        <div class="container">
+          <a class="back-link" href="/#conferences">← Back to Talks</a>
+          <div class="section-card event-hero">
+            <h1>DFT and Models 2021</h1>
+            <p class="event-sub">Psi-k School “Bridging first-principles calculations and effective Hamiltonians”</p>
+            <p class="event-meta">June 7–16, 2021 · online, hosted by IIT Genova, Italy · 243 registered participants</p>
+            <p>Supported by the <a href="https://psi-k.net" target="_blank" rel="noopener noreferrer">Psi-k Charity</a>; registration was free of charge. Primary Psi-k Working Group: WG C3, Magnetism and spintronics.</p>
+            <div class="organizers">
+              <div><strong>Sergey Artyukhin</strong><br /><span class="event-meta">Istituto Italiano di Tecnologia, Genova, Italy</span></div>
+              <div><strong>Peng Chen</strong><br /><span class="event-meta">University of Arkansas, Fayetteville, USA</span></div>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <h2>Abstract and objectives</h2>
+            <p>First-principles calculations (DFT, DMFT) are very successful in describing materials at a unit cell scale. Simplified models have often inspired these approaches and have a great pedagogical value, as well as enable modelling at larger scales, where the performance of functional materials is often defined. For instance, switching of ferroic materials is determined by the dynamics of their complex domain arrangements, and novel electronic and memory devices are being developed using domain walls and skyrmions in non-collinear magnets and multiferroics. Recent developments of Wannier function-based methods, including computation of topological invariants and electron–phonon coupling, as well as density functional perturbation theory approaches for treating gradients of strains and other order parameters, enable the computation of coefficients of complex models. Methods for automatic determination of model parameters from DFT are being developed. Notably Scale-Up allows to automatically generate and simulate an atomistic model representing structural distortions, strains and selected electronic degrees of freedom. Multibinit project aims to bridge Abinit DFT code and atomistic models. L-Invariant uses symmetry to derive a Landau-type model and performs automatic generation of DFT data set, subsequent fitting of the model parameters and Monte-Carlo and phase-field simulations of the models.</p>
+            <p>The school aims to provide the students with the review of important phenomena in solid state physics, modeling approaches, ab-initio methodology and practical sessions that combine first-principles and model calculations on realistic materials. Topics include elastic and ferroelectric properties, magnetic exchanges, particularly in materials with strong spin-orbit coupling, interactions between (uniform and nonuniform) strains, structural and magnetic order parameters, finite-temperature properties, basics of strongly correlated electrons and electron–phonon interactions.</p>
+          </div>
+
+          <div class="section-card schedule-card">
+            <h2>Programme</h2>
+            <p class="event-meta">Times are Central European Summer Time (CEST). Talk titles link to Zoom recordings.</p>
+            <h3>Mon, June 7</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Roser Valenti</strong> — <a href="https://zoom.us/rec/share/aAZJZiuO9FxDbSTpcBXhs6iCL3_59OxQPsTx7lj8lOthRb-DD3APO8Jji3CCS4mj.5rz6dtBWzwY8i6r6?startTime=1623067401000" target="_blank" rel="noopener noreferrer">Extraction of low-energy effective spin models from ab-initio and applications</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Oswaldo Dieguez</strong> — <a href="https://zoom.us/rec/share/aAZJZiuO9FxDbSTpcBXhs6iCL3_59OxQPsTx7lj8lOthRb-DD3APO8Jji3CCS4mj.5rz6dtBWzwY8i6r6?startTime=1623070966000" target="_blank" rel="noopener noreferrer">Landau models for epitaxial ferroelectric oxide films from electronic structure calculations</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Tue, June 8</h3>
+            <ul class="schedule">
+              <li><span class="time">15:00</span> <span>Contributed presentations</span></li>
+              <li><span class="time">16:00</span> <span><strong>Laurent Bellaiche</strong> — <a href="https://zoom.us/rec/share/F8Kod0i3A35FaRWSZPPwf-maYdN4EL9ygZf7IEnnUWxPQsW_AXWVWnpbGiRjUFiX.iQSZBCHWJhT_wKa4?startTime=1623157231000" target="_blank" rel="noopener noreferrer">Model Hamiltonians for ferroelectrics, antiferroelectrics and multiferroics</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Wed, June 9</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Hongjun Xiang</strong> — <a href="https://zoom.us/rec/share/-PP5DZyVan7pYd09h0D4rUu1IOhKJDTwafB9N7PTxpUkTWYgt1I7i0_Tp9ClBTLn._1psCMzOYeQbUvUY?startTime=1623240006000" target="_blank" rel="noopener noreferrer">Effective models from DFT: four-state method and beyond</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Stefano Sanvito</strong> — <a href="https://zoom.us/rec/share/-PP5DZyVan7pYd09h0D4rUu1IOhKJDTwafB9N7PTxpUkTWYgt1I7i0_Tp9ClBTLn._1psCMzOYeQbUvUY?startTime=1623243832000" target="_blank" rel="noopener noreferrer">High-throughput magnetic materials screening</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">16:00</span> <span><strong>Changsong Xu</strong> — <a href="https://zoom.us/rec/share/-PP5DZyVan7pYd09h0D4rUu1IOhKJDTwafB9N7PTxpUkTWYgt1I7i0_Tp9ClBTLn._1psCMzOYeQbUvUY?startTime=1623243832000" target="_blank" rel="noopener noreferrer">Tutorial on 4-state method in anisotropic magnetic system</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Thu, June 10</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Sergey Streltsov</strong> — <a href="https://zoom.us/rec/share/-hZqX_TAmaUPaFdGgPoIPrCusOuv_OSndretstUZHD0H4TcIrmKE47dg7XDXO9aC.G7W2rlp_ghA-HpUb?startTime=1623326616000" target="_blank" rel="noopener noreferrer">Orbitals in condensed matter physics: Basics and Recent Progress</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Peng Chen</strong> — <a href="https://zoom.us/rec/share/Rkz_e1g1T-OqnhrYer9_wo5Nm3rV4OJ_8tZiMQyS6RZoj-hMo_o9pipjwGkr0j9v.O5WZhKh4EECKZ2TJ?startTime=1623330233000" target="_blank" rel="noopener noreferrer">Tutorial on Effective Hamiltonians with LINVARIANT code</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">16:00</span> <span><strong>Hongjian Zhao</strong> — <a href="https://zoom.us/rec/share/Rkz_e1g1T-OqnhrYer9_wo5Nm3rV4OJ_8tZiMQyS6RZoj-hMo_o9pipjwGkr0j9v.O5WZhKh4EECKZ2TJ?startTime=1623333794000" target="_blank" rel="noopener noreferrer">Understanding noncollinear magnetic structures from symmetry point of view</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Fri, June 11</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Eric Bousquet</strong> — <a href="https://zoom.us/rec/share/ohKaap8-YOmW2uVAwgz2THarbyIiPr7r7_eyYnPHsNIuY9LWY0GBN14HNTCR8bPi.YgOIirFqBhj7iNIL?startTime=1623412974000" target="_blank" rel="noopener noreferrer">Non-collinear magnetism from DFT: magnetic interactions and magnetoelectric response</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Dominik Juraschek</strong> — <a href="https://zoom.us/rec/share/ohKaap8-YOmW2uVAwgz2THarbyIiPr7r7_eyYnPHsNIuY9LWY0GBN14HNTCR8bPi.YgOIirFqBhj7iNIL?startTime=1623412974000" target="_blank" rel="noopener noreferrer">Nonlinear phonon dynamics from first principles</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">16:00</span> <span><strong>Sobhit Singh</strong> — <a href="https://zoom.us/rec/share/ohKaap8-YOmW2uVAwgz2THarbyIiPr7r7_eyYnPHsNIuY9LWY0GBN14HNTCR8bPi.YgOIirFqBhj7iNIL?startTime=1623412974000" target="_blank" rel="noopener noreferrer">Tutorial on pyprocar</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Mon, June 14</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Nicola Marzari</strong> — <a href="https://zoom.us/rec/share/QHNWPujN3QiYADf_dresvU1arOc3pu2e8tEjbzDKrQvpBhHh_xgEzG2Cr2MuvVEE.gCglOw1b9NGkIzPX?startTime=1623672106000" target="_blank" rel="noopener noreferrer">Limitations of DFT+U, extended Hubbard</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Iurii Timrov</strong> — <a href="https://zoom.us/rec/share/bm9Z5mO8I8qnxf-YGd7SL51XRYcOyN7M7sFbHyELzYc_3xlfTp85JiO95_0zh24z._Dy6cWWyk_YOl9lD?startTime=1623676113000" target="_blank" rel="noopener noreferrer">Tutorial on extended Hubbard</a> <span class="rec">▶ recording</span> (<a href="https://github.com/materialscloud-org/learn-fireside-hubbard" target="_blank" rel="noopener noreferrer">materials</a>)</span></li>
+              <li><span class="time">16:00</span> <span><strong>Philippe Ghosez</strong> — From first-principles data to predictive second-principles lattice models: the MULTIBINIT initiative</span></li>
+            </ul>
+            <h3>Tue, June 15</h3>
+            <ul class="schedule">
+              <li><span class="time">14:00</span> <span><strong>Ingrid Mertig</strong> — <a href="https://zoom.us/rec/share/nGCsig5aUalCDesnymzjYoBZBCQi4ZEXS5eqEakBwIPB-8z3mPrtwUDH4qnLnuak.A1aonOvE2zW1wWX1?startTime=1623758492000" target="_blank" rel="noopener noreferrer">Topological properties and transversal transport coefficients</a> <span class="rec">▶ recording</span></span></li>
+              <li><span class="time">15:00</span> <span><strong>Sergey Nikolaev</strong> — The Hubbard model from DFT and its application to quantum materials</span></li>
+              <li><span class="time">16:00</span> <span><strong>Andrey Leonov</strong> — <a href="https://zoom.us/rec/share/npFr8AmDZJabyYKAzStW6hWwbNbvnuteBoJi_5D8fm2biunEgSeVHc8RC5srNwS3.6g0DoePQiM40uRcd?startTime=1623766734000" target="_blank" rel="noopener noreferrer">Modelling magnetic skyrmions</a> <span class="rec">▶ recording</span></span></li>
+            </ul>
+            <h3>Wed, June 16 — contributed talks</h3>
+            <ul class="schedule">
+              <li><span class="time" data-wide>14:00–16:00</span> <span><a href="https://zoom.us/rec/share/64B-UcKkNGsnAsDr0D3-DbOASvusnH-OTNJ-JllZH7smkBJV39V_zW02X6I5Kgz4.MukfTw6mJSoJV5c2?startTime=1623845063000" target="_blank" rel="noopener noreferrer">Session recording</a></span></li>
+              <li><span class="time">14:00</span> <span><strong>Ryota Ono</strong> — Magnetically induced ferroelectricity in spin-1/2 Ba<sub>2</sub>CuGe<sub>2</sub>O<sub>7</sub></span></li>
+              <li><span class="time">14:15</span> <span><strong>Raihan Ahammed</strong> — Ultrahigh out-of-plane piezoelectricity meets giant Rashba effect in 2D Janus monolayers and bilayers of group IV transition metal tri-chalcogenides</span></li>
+              <li><span class="time">14:30</span> <span><strong>Amit Chauhan</strong> — Exploration of trivial and non-trivial electronic phases, and collinear and non-collinear magnetic phases in low-spin d<sup>5</sup> perovskites</span></li>
+              <li><span class="time">14:45</span> <span><strong>David O&#x27;Regan</strong> — The partner of the Hubbard U: interpretation of Hund’s J in DFT+U methods, linear-response calculations for J, and the results to expect</span></li>
+              <li><span class="time">15:00</span> <span><strong>Louis Ponet</strong> — Multiferroic crankshaft in GdMn<sub>2</sub>O<sub>5</sub></span></li>
+              <li><span class="time">15:15</span> <span><strong>Xin Wang</strong> — Finite-temperature dynamics in cesium lead iodide</span></li>
+              <li><span class="time">15:30</span> <span><strong>Ramesh Kumar</strong> — Topological phase transition using external pressure</span></li>
+              <li><span class="time">15:45</span> <span><strong>Sujoy Datta</strong> — Spin Hall conduction in simple 2D systems</span></li>
+              <li><span class="time">16:30</span> <span><strong>Sergey Artyukhin, Peng Chen</strong> — Closing remarks; contributed presentation awards</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <p>Quantum Materials Theory, Genova, Italy</p>
+      </div>
+    </footer>
+
+    <script>
+      const root = document.documentElement;
+      const btn  = document.getElementById('themeToggle');
+      function applyTheme(t) {
+        root.dataset.theme = t;
+        btn.textContent = t === 'dark' ? '☀' : '🌙';
+        localStorage.setItem('iqmt-theme', t);
+      }
+      const saved     = localStorage.getItem('iqmt-theme');
+      const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      applyTheme(saved || preferred);
+      btn.addEventListener('click', () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+    </script>
+  </body>
+</html>
