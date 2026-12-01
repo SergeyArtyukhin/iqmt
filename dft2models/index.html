@@ -17,7 +17,8 @@
       .page-section { padding: 2rem 0 0; }
       .back-link { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; text-decoration: none; }
       .back-link:hover { color: var(--accent); }
-      .event-hero { padding: 2rem; }
+      .event-hero, .text-card { padding: 2rem; }
+      @media (max-width: 560px) { .event-hero, .text-card { padding: 1.25rem; } }
       .event-hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 0.3rem; }
       .event-sub { font-size: 1.15rem; font-weight: 600; margin: 0.2rem 0 0.6rem; }
       .event-meta { color: var(--muted); }
@@ -67,13 +68,13 @@
             </div>
           </div>
 
-          <div class="section-card">
+          <div class="section-card text-card">
             <h2>Abstract and objectives</h2>
             <p>First-principles calculations (DFT, DMFT) are very successful in describing materials at a unit cell scale. Simplified models have often inspired these approaches and have a great pedagogical value, as well as enable modelling at larger scales, where the performance of functional materials is often defined. For instance, switching of ferroic materials is determined by the dynamics of their complex domain arrangements, and novel electronic and memory devices are being developed using domain walls and skyrmions in non-collinear magnets and multiferroics. Recent developments of Wannier function-based methods, including computation of topological invariants and electron–phonon coupling, as well as density functional perturbation theory approaches for treating gradients of strains and other order parameters, enable the computation of coefficients of complex models. Methods for automatic determination of model parameters from DFT are being developed. Notably Scale-Up allows to automatically generate and simulate an atomistic model representing structural distortions, strains and selected electronic degrees of freedom. Multibinit project aims to bridge Abinit DFT code and atomistic models. L-Invariant uses symmetry to derive a Landau-type model and performs automatic generation of DFT data set, subsequent fitting of the model parameters and Monte-Carlo and phase-field simulations of the models.</p>
             <p>The school aims to provide the students with the review of important phenomena in solid state physics, modeling approaches, ab-initio methodology and practical sessions that combine first-principles and model calculations on realistic materials. Topics include elastic and ferroelectric properties, magnetic exchanges, particularly in materials with strong spin-orbit coupling, interactions between (uniform and nonuniform) strains, structural and magnetic order parameters, finite-temperature properties, basics of strongly correlated electrons and electron–phonon interactions.</p>
           </div>
 
-          <div class="section-card schedule-card">
+          <div class="section-card text-card schedule-card">
             <h2>Programme</h2>
             <p class="event-meta">Times are Central European Summer Time (CEST). Talk titles link to Zoom recordings.</p>
             <h3>Mon, June 7</h3>
